@@ -1,0 +1,26 @@
+{
+  "name": "deepwiki-extractor-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to extract entire documentation sites using Playwright",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "extract": "node index.js",
+    "install-browsers": "playwright install chromium"
+  },
+  "keywords": [
+    "documentation",
+    "extractor",
+    "playwright",
+    "markdown",
+    "llm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "commander": "^11.1.0",
+    "ora": "^8.0.1",
+    "chalk": "^5.3.0"
+  }
+}
